@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bazaar Dual Truth Arena — Top 50 Star-Ranked OSS MCPs &amp; Top 20 Commercial APIs</title>
+<style>
+  :root {
+    --bg:#FBFBF8; --surface:#FFFFFF; --muted-bg:#F3F3EF; --border:#E4E4DE;
+    --ink:#10110F; --muted:#52544E; --ok:#118453; --ok-bg:#EAF6F0;
+    --warn:#B45309; --warn-bg:#FEF3C7; --err:#B91C1C; --err-bg:#FEE2E2;
+    --info:#1D4ED8; --info-bg:#DBEAFE;
+  }
+  * { box-sizing:border-box; }
+  body { background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; margin:0; padding:32px 20px 64px; line-height:1.5; }
+  .wrap { max-width:1200px; margin:0 auto; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--ok); background:var(--ok-bg); padding:4px 10px; border-radius:999px; letter-spacing:0.04em; }
+  h1 { font-size:36px; margin:12px 0 8px; letter-spacing:-0.02em; }
+  p.lead { color:var(--muted); font-size:16px; max-width:860px; margin:0 0 22px; }
+  .cta { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
+  .btn { display:inline-block; padding:9px 15px; border-radius:8px; font-weight:600; font-size:14px; text-decoration:none; border:1px solid #DCDCD6; color:var(--ink); background:var(--surface); }
+  .btn.pri { background:var(--ok); color:#FFFFFF; border-color:var(--ok); }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-bottom:24px; }
+  .kpi { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+  .kpi .lbl { font-size:12px; text-transform:uppercase; letter-spacing:0.05em; color:var(--muted); font-weight:700; }
+  .kpi .val { font-size:26px; font-weight:800; margin:4px 0; }
+  .kpi .sub { font-size:13px; color:var(--muted); }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; margin-bottom:14px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; }
+  .tab { cursor:pointer; border:1px solid var(--border); background:var(--surface); color:var(--ink); padding:8px 14px; border-radius:8px; font-weight:600; font-size:14px; }
+  .tab.active { background:var(--ink); color:#FFFFFF; border-color:var(--ink); }
+  input.search { padding:8px 12px; border:1px solid var(--border); border-radius:8px; font-size:14px; min-width:260px; background:var(--surface); }
+  .table-wrap { overflow-x:auto; background:var(--surface); border:1px solid var(--border); border-radius:12px; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #EFEFEA; font-size:13px; vertical-align:top; }
+  th { background:var(--muted-bg); font-weight:700; color:#333530; white-space:nowrap; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; background:var(--muted-bg); padding:2px 5px; border-radius:4px; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; white-space:nowrap; }
+  .pill.ok { background:var(--ok-bg); color:var(--ok); }
+  .pill.warn { background:var(--warn-bg); color:var(--warn); }
+  .pill.err { background:var(--err-bg); color:var(--err); }
+  .pill.info { background:var(--info-bg); color:var(--info); }
+  .snip { display:block; margin-top:4px; font-size:11px; color:var(--muted); max-width:340px; word-break:break-word; }
+  a { color:#0F6B43; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .meta-bar { font-size:12px; color:var(--muted); margin-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">DUAL TRUTH ARENA v2.0 · US DIRECT EGRESS</span>
+  <h1>Bazaar Dual Truth Arena</h1>
+  <p class="lead">
+    Zero-alphabetical-slice, zero-synthetic-metric reliability telemetry across the
+    <strong>Top 50 GitHub-Star OSS MCP Servers</strong> (<code>sort=stars&amp;order=desc</code>) and
+    <strong>Top 20 High-Price Commercial Agent APIs/SaaS</strong>. Every row exposes real HTTP status,
+    Fake-200 evidence snippets, live <code>tools/list</code> &amp; <code>tools/call</code> or <code>uvx</code>/<code>npx</code> stdio telemetry,
+    honest <code>BLOCKED_BY_API_PAYWALL</code> disclosures, and strict 1:1 Causal Bazaar replacements or <code>UNMET_DEMAND</code>.
+  </p>
+  <div class="cta">
+    <a class="btn pri" href="https://bazaar.fastmesh.dev/arena">Live Arena on Causal Bazaar</a>
+    <a class="btn" href="https://bazaar.fastmesh.dev/api/arena/benchmarks?limit=80">Benchmarks API JSON</a>
+    <a class="btn" href="./arena_data.json">Raw Dual Truth JSON</a>
+    <a class="btn" href="https://bazaar.fastmesh.dev/x402/catalog">Proven x402 Catalog</a>
+    <a class="btn" href="https://bazaar.fastmesh.dev/api/creator/claim-split">70/30 OSS Royalty Ledger</a>
+    <a class="btn" href="https://github.com/pjrpjr/bazaar-truth-arena">GitHub Source &amp; CLI</a>
+  </div>
+  <div class="kpis" id="kpis">
+    <div class="kpi"><div class="lbl">Loading</div><div class="val">...</div><div class="sub">Fetching live Dual Truth Arena data</div></div>
+  </div>
+  <div class="controls">
+    <div class="tabs">
+      <button class="tab active" data-tab="oss">Track A · Top 50 Star-Ranked OSS MCPs</button>
+      <button class="tab" data-tab="commercial">Track B · Top 20 Commercial APIs / SaaS</button>
+      <button class="tab" data-tab="gaps">Unmet Demand Backlog</button>
+    </div>
+    <input class="search" id="search" type="search" placeholder="Filter repo, vendor, verdict, card...">
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead id="thead"></thead>
+      <tbody id="tbody"><tr><td colspan="6">Loading arena_data.json...</td></tr></tbody>
+    </table>
+  </div>
+  <div class="meta-bar" id="meta-bar"></div>
+</div>
+<script>
+(function(){
+  var DATA = null;
+  var TAB = "oss";
+  function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function badge(v){
+    var s = String(v||"");
+    if (s.indexOf("FAKE_200") >= 0) return "<span class='pill err'>"+esc(s)+"</span>";
+    if (s.indexOf("_OK") >= 0 && s.indexOf("UNHOSTED") < 0) return "<span class='pill ok'>"+esc(s)+"</span>";
+    if (s.indexOf("STDIO_HANDSHAKE_OK") >= 0) return "<span class='pill info'>"+esc(s)+"</span>";
+    return "<span class='pill warn'>"+esc(s)+"</span>";
+  }
+  function repCell(rep){
+    if (!rep || rep === "UNMET_DEMAND") return "<span class='pill warn'>UNMET_DEMAND</span>";
+    var url = "https://bazaar.fastmesh.dev/x402/cards/" + encodeURIComponent(rep) + "/mcp";
+    return "<a href='"+esc(url)+"' target='_blank' rel='noopener'><code>"+esc(rep)+"</code></a>";
+  }
+  function renderKpis(d){
+    var a = d.track_a_oss_summary || {};
+    var b = d.track_b_commercial_summary || {};
+    var ld = a.letter_diversity || {};
+    document.getElementById("kpis").innerHTML = [
+      "<div class='kpi'><div class='lbl'>Track A · Top 50 OSS MCPs</div><div class='val'>"+esc(a.count||0)+" servers</div><div class='sub'>"+esc((a.min_stars||0).toLocaleString())+"★ – "+esc((a.max_stars||0).toLocaleString())+"★ · "+esc(ld.unique_letters||0)+" starting letters (max "+Math.round((ld.top_letter_share||0)*100)+"%)</div></div>",
+      "<div class='kpi'><div class='lbl'>Remote Hosting Gap</div><div class='val'>"+esc(a.remote_live_ok||0)+" live / "+esc(a.unhosted_stdio_or_local||0)+" unhosted</div><div class='sub'>"+esc(a.remote_auth_walled||0)+" auth-walled · "+esc(a.stdio_handshakes_verified||0)+" live stdio handshakes · "+esc(a.fake_200_trapped||0)+" Fake-200</div></div>",
+      "<div class='kpi'><div class='lbl'>Track B · Top 20 Commercial APIs</div><div class='val'>"+esc(b.live_probed_ok||0)+" live / "+esc(b.blocked_by_api_paywall||0)+" paywalled</div><div class='sub'>"+esc(b.pricing_unit_parsed_count||0)+" unit &amp; "+esc(b.pricing_monthly_parsed_count||0)+" monthly prices parsed · Gate "+esc(b.paywall_gate_id||"—")+"</div></div>",
+      "<div class='kpi'><div class='lbl'>Strict 1:1 Bazaar Coverage</div><div class='val'>"+esc((a.bazaar_1to1_matched||0)+(b.bazaar_1to1_matched||0))+" matched / "+esc(d.unmet_demand_total||0)+" gaps</div><div class='sub'>Zero unrelated catch-all replacements · Median live latency "+esc(d.median_latency_ms!=null?d.median_latency_ms+" ms":"—")+"</div></div>"
+    ].join("");
+    document.getElementById("meta-bar").textContent = "Probed UTC: " + (d.probed_at_utc||"") + " · Egress: " + (d.egress_note||"US direct") + " · Schema: " + (d.schema_version||"dual-truth-arena/2.0");
+  }
+  function renderTable(){
+    if (!DATA) return;
+    var q = (document.getElementById("search").value || "").trim().toLowerCase();
+    var thead = document.getElementById("thead");
+    var tbody = document.getElementById("tbody");
+    if (TAB === "oss") {
+      thead.innerHTML = "<tr><th>#</th><th>OSS MCP Repo (Stars · License)</th><th>Availability &amp; Mode</th><th>Live Verdict &amp; Evidence</th><th>Tools / Latency</th><th>1:1 Bazaar Replacement</th></tr>";
+      var rows = (DATA.oss_mcp_probes || []).filter(function(r){
+        return !q || JSON.stringify(r).toLowerCase().indexOf(q) >= 0;
+      });
+      tbody.innerHTML = rows.map(function(r, idx){
+        var repoUrl = "https://github.com/" + r.repo;
+        var ev = r.fake_200_detected ? ("Fake-200: " + r.fake_200_evidence_snippet) : (r.reason || "");
+        var toolsTxt = r.tools_count != null ? (r.tools_count + " tools" + (r.sample_call_ok === true ? " · call OK" : "")) : "—";
+        var latTxt = r.latency_ms != null ? (Math.round(Number(r.latency_ms)) + " ms") : "—";
+        return "<tr><td>"+(idx+1)+"</td><td><a href='"+esc(repoUrl)+"' target='_blank' rel='noopener'><strong>"+esc(r.repo)+"</strong></a><span class='snip'>"+Number(r.stars||0).toLocaleString()+"★ · "+esc(r.language||"")+" · "+esc(r.license||"UNKNOWN")+"</span></td><td><code>"+esc(r.hosted_availability||"")+"</code><span class='snip'>"+esc(r.probe_mode||"")+"</span></td><td>"+badge(r.verdict)+" <span class='snip'>HTTP "+esc(r.http_status)+" · "+esc(ev)+"</span></td><td>"+esc(toolsTxt)+"<span class='snip'>"+esc(latTxt)+"</span></td><td>"+repCell(r.bazaar_replacement_card)+"</td></tr>";
+      }).join("") || "<tr><td colspan='6'>No matching OSS MCP servers.</td></tr>";
+    } else if (TAB === "commercial") {
+      thead.innerHTML = "<tr><th>#</th><th>Commercial API / SaaS</th><th>Live Verdict &amp; Auth</th><th>Latency</th><th>Public Pricing (Live Fetched)</th><th>1:1 Bazaar Replacement</th></tr>";
+      var rows = (DATA.commercial_probes || []).filter(function(r){
+        return !q || JSON.stringify(r).toLowerCase().indexOf(q) >= 0;
+      });
+      tbody.innerHTML = rows.map(function(r, idx){
+        var priceParts = [];
+        if (r.unit_price_usd != null) priceParts.push("$" + r.unit_price_usd + "/unit");
+        if (r.monthly_entry_price_usd != null) priceParts.push("$" + r.monthly_entry_price_usd + "/mo");
+        var priceStr = priceParts.length ? priceParts.join(" · ") : "null (unparsed/gated)";
+        var ev = r.fake_200_detected ? ("Fake-200: " + r.fake_200_evidence_snippet) : (r.paywall_evidence_snippet || r.reason || "");
+        var latTxt = r.latency_ms != null ? (Math.round(Number(r.latency_ms)) + " ms") : "null (paywalled)";
+        return "<tr><td>"+(idx+1)+"</td><td><strong>"+esc(r.title)+"</strong><span class='snip'>"+esc(r.category)+" · <code>"+esc(r.target)+"</code></span></td><td>"+badge(r.verdict)+"<span class='snip'>HTTP "+esc(r.http_status)+" · "+esc(r.auth_source||"")+" · "+esc(ev)+"</span></td><td><code>"+esc(latTxt)+"</code></td><td><a href='"+esc(r.pricing_source_url||"#")+"' target='_blank' rel='noopener'>"+esc(priceStr)+"</a><span class='snip'>"+esc(r.pricing_evidence_snippet||"")+"</span></td><td>"+repCell(r.bazaar_replacement_card)+"</td></tr>";
+      }).join("") || "<tr><td colspan='6'>No matching Commercial SaaS targets.</td></tr>";
+    } else {
+      thead.innerHTML = "<tr><th>#</th><th>Target</th><th>Track</th><th>Stars / Unit Price</th><th>Current Verdict</th><th>Gap Reason</th></tr>";
+      var rows = (DATA.unmet_demand_gaps || []).filter(function(r){
+        return !q || JSON.stringify(r).toLowerCase().indexOf(q) >= 0;
+      });
+      tbody.innerHTML = rows.map(function(r, idx){
+        var metric = r.stars != null ? (Number(r.stars).toLocaleString() + "★") : (r.unit_price_usd != null ? ("$" + r.unit_price_usd + "/unit") : "—");
+        return "<tr><td>"+(idx+1)+"</td><td><code>"+esc(r.target)+"</code></td><td>"+esc(r.track)+"</td><td>"+esc(metric)+"</td><td>"+badge(r.verdict)+"</td><td><code>"+esc(r.gap_reason)+"</code></td></tr>";
+      }).join("") || "<tr><td colspan='6'>No unmet demand gaps matching filter.</td></tr>";
+    }
+  }
+  document.querySelectorAll(".tab").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll(".tab").forEach(function(b){ b.classList.remove("active"); });
+      btn.classList.add("active");
+      TAB = btn.getAttribute("data-tab");
+      renderTable();
+    });
+  });
+  document.getElementById("search").addEventListener("input", renderTable);
+  fetch("./arena_data.json").then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+    DATA = d; renderKpis(d); renderTable();
+  }).catch(function(){
+    fetch("./arena.json").then(function(r){ return r.json(); }).then(function(d){
+      DATA = d; renderKpis(d); renderTable();
+    });
+  });
+})();
+</script>
+</body>
+</html>
