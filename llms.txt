@@ -1,6 +1,6 @@
 # Bazaar Dual Truth Arena (v2.0)
 
-> Live US-egress reliability & pricing telemetry across Top 50 GitHub-Star OSS MCPs and Top 20 Commercial Agent APIs/SaaS (probed 2026-12-07T22:50:35Z). Zero alphabetical head-slicing, zero synthetic numbers, strict 1:1 replacements or UNMET_DEMAND.
+> Live US-egress reliability & pricing telemetry across Top 50 GitHub-Star OSS MCPs and Top 20 Commercial Agent APIs/SaaS (probed 2026-12-07T22:54:54Z). Zero alphabetical head-slicing, zero synthetic numbers, strict 1:1 replacements or UNMET_DEMAND.
 
 - Interactive Dashboard: https://pjrpjr.github.io/bazaar-truth-arena/
 - Raw Dual Truth JSON: https://pjrpjr.github.io/bazaar-truth-arena/arena_data.json

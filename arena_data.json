@@ -1,7 +1,7 @@
 {
   "ok": true,
   "schema_version": "dual-truth-arena/2.0",
-  "probed_at_utc": "2026-12-07T22:50:35Z",
+  "probed_at_utc": "2026-12-07T22:54:54Z",
   "egress_note": "RackNerd US direct egress (non-Fake-IP)",
   "targets_probed": 70,
   "track_a_oss_summary": {
@@ -42,7 +42,7 @@
         "p": 1
       }
     },
-    "median_latency_ms": 203.1
+    "median_latency_ms": 230.05
   },
   "track_b_commercial_summary": {
     "count": 20,
@@ -53,7 +53,7 @@
     "pricing_monthly_parsed_count": 10,
     "bazaar_1to1_matched": 5,
     "unmet_demand_count": 15,
-    "median_live_latency_ms": 628.08,
+    "median_live_latency_ms": 608.32,
     "paywall_gate_id": "G-43"
   },
   "live_jsonrpc_ok": 10,
@@ -61,8 +61,8 @@
   "auth_walled_count": 6,
   "blocked_by_api_paywall_count": 15,
   "unmet_demand_total": 63,
-  "median_latency_ms": 205.97,
-  "p95_latency_ms": 14751.12,
+  "median_latency_ms": 231.08,
+  "p95_latency_ms": 3699.67,
   "oss_mcp_probes": [
     {
       "target": "modelcontextprotocol/servers",
@@ -93,7 +93,7 @@
       ],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 1644.94,
+      "latency_ms": 2579.15,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -124,7 +124,7 @@
       ],
       "sample_call_ok": true,
       "sample_call_tool": "resolve-library-id",
-      "latency_ms": 232.67,
+      "latency_ms": 230.73,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -162,7 +162,7 @@
       ],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 2217.47,
+      "latency_ms": 2275.12,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -229,7 +229,7 @@
       ],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 4598.56,
+      "latency_ms": 2882.74,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -257,7 +257,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 405.22,
+      "latency_ms": 256.42,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -286,7 +286,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 2989.76,
+      "latency_ms": 3699.67,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -323,7 +323,7 @@
       ],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 3177.15,
+      "latency_ms": 3346.98,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -351,7 +351,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 241.14,
+      "latency_ms": 246.59,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -380,7 +380,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 14751.12,
+      "latency_ms": 2735.98,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -402,14 +402,14 @@
       "probe_ok": false,
       "http_status": 200,
       "verdict": "UNHOSTED_STDIO_REQUIRES_LOCAL_ENV",
-      "reason": "stdio_init_failed:npm:@toolbox-sdk/server",
+      "reason": "2026-12-07T22:54:20.517949392Z ERROR \"unable to read config file at \\\"tools.yaml\\\": open tools.yaml: no such file or directory\" Error: unable to read config fil",
       "fake_200_detected": false,
       "fake_200_evidence_snippet": "",
       "tools_count": null,
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 1707.8,
+      "latency_ms": 2079.98,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -467,7 +467,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 16027.69,
+      "latency_ms": 16009.71,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -505,7 +505,7 @@
       "repo": "mrexodia/ida-pro-mcp",
       "title": "mrexodia/ida-pro-mcp",
       "track": "oss_mcp_top50",
-      "stars": 13715,
+      "stars": 13716,
       "license": "MIT",
       "language": "Python",
       "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
@@ -525,7 +525,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 89.64,
+      "latency_ms": 74.75,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -554,7 +554,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 112.04,
+      "latency_ms": 111.19,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -612,7 +612,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 77.83,
+      "latency_ms": 175.38,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -641,7 +641,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 109.39,
+      "latency_ms": 140.07,
       "bazaar_replacement_card": "iron_router_live_proxy_actuator_v2",
       "replacement_match_reason": "strict_1to1_domain:llm_search_inference"
     },
@@ -670,7 +670,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 184.56,
+      "latency_ms": 199.28,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -698,7 +698,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 380.85,
+      "latency_ms": 420.19,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -760,7 +760,7 @@
       ],
       "sample_call_ok": null,
       "sample_call_tool": "fetch_servers_documentation",
-      "latency_ms": 550.29,
+      "latency_ms": 654.11,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -789,7 +789,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 141.03,
+      "latency_ms": 107.81,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -817,7 +817,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 172.82,
+      "latency_ms": 156.52,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -846,7 +846,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 202.6,
+      "latency_ms": 167.72,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -875,7 +875,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 249.83,
+      "latency_ms": 184.36,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -933,7 +933,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 191.42,
+      "latency_ms": 221.23,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -961,7 +961,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 318.26,
+      "latency_ms": 314.52,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -990,7 +990,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 79.84,
+      "latency_ms": 177.86,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1048,7 +1048,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 123.61,
+      "latency_ms": 90.96,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1077,7 +1077,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 122.99,
+      "latency_ms": 130.0,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1105,7 +1105,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 238.09,
+      "latency_ms": 230.05,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1139,7 +1139,7 @@
       ],
       "sample_call_ok": false,
       "sample_call_tool": "read_me",
-      "latency_ms": 233.51,
+      "latency_ms": 252.01,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1168,7 +1168,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 179.83,
+      "latency_ms": 245.78,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1196,7 +1196,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 596.48,
+      "latency_ms": 558.21,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1227,7 +1227,7 @@
       ],
       "sample_call_ok": true,
       "sample_call_tool": "web_search_exa",
-      "latency_ms": 210.2,
+      "latency_ms": 231.43,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1255,7 +1255,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 499.8,
+      "latency_ms": 458.32,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1283,7 +1283,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 203.1,
+      "latency_ms": 205.41,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1312,7 +1312,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 202.72,
+      "latency_ms": 200.55,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1341,7 +1341,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 56.97,
+      "latency_ms": 67.04,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1372,7 +1372,7 @@
       ],
       "sample_call_ok": false,
       "sample_call_tool": "search_cloudflare_documentation",
-      "latency_ms": 118.64,
+      "latency_ms": 251.01,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1401,7 +1401,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 205.69,
+      "latency_ms": 199.86,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1430,7 +1430,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 80.58,
+      "latency_ms": 66.88,
       "bazaar_replacement_card": "bazaar_people_verified_outreach_v2",
       "replacement_match_reason": "strict_1to1_domain:b2b_people_enrichment"
     },
@@ -1459,7 +1459,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 112.38,
+      "latency_ms": 101.65,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1488,7 +1488,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 180.68,
+      "latency_ms": 207.69,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1517,7 +1517,7 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 73.65,
+      "latency_ms": 85.92,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     },
@@ -1545,14 +1545,14 @@
       "sample_tools": [],
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 189.76,
+      "latency_ms": 292.53,
       "bazaar_replacement_card": "UNMET_DEMAND",
       "replacement_match_reason": "no_verified_1to1_bazaar_card"
     }
   ],
   "commercial_probes": [
     {
-      "target": "saas:firecrawl",
+      "target": "firecrawl",
       "title": "Firecrawl",
       "track": "commercial_saas_top20",
       "category": "web_scraping_markdown",
@@ -1568,7 +1568,7 @@
       "tools_count": null,
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 628.08,
+      "latency_ms": 462.11,
       "unit_price_usd": null,
       "monthly_entry_price_usd": 16.0,
       "pricing_source_url": "https://www.firecrawl.dev/pricing",
@@ -1578,7 +1578,7 @@
       "blocked_by_paywall": false
     },
     {
-      "target": "saas:apify",
+      "target": "apify",
       "title": "Apify",
       "track": "commercial_saas_top20",
       "category": "web_scraping_actors",
@@ -1594,7 +1594,7 @@
       "tools_count": null,
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 648.12,
+      "latency_ms": 608.32,
       "unit_price_usd": 0.0025,
       "monthly_entry_price_usd": 5.0,
       "pricing_source_url": "https://apify.com/pricing",
@@ -1604,7 +1604,7 @@
       "blocked_by_paywall": false
     },
     {
-      "target": "saas:apollo",
+      "target": "apollo",
       "title": "Apollo",
       "track": "commercial_saas_top20",
       "category": "b2b_people_enrichment",
@@ -1631,7 +1631,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:exa",
+      "target": "exa",
       "title": "Exa",
       "track": "commercial_saas_top20",
       "category": "neural_web_search",
@@ -1647,7 +1647,7 @@
       "tools_count": 2,
       "sample_call_ok": true,
       "sample_call_tool": "web_search_exa",
-      "latency_ms": 206.26,
+      "latency_ms": 190.93,
       "unit_price_usd": 0.004,
       "monthly_entry_price_usd": null,
       "pricing_source_url": "https://exa.ai/pricing",
@@ -1657,7 +1657,7 @@
       "blocked_by_paywall": false
     },
     {
-      "target": "saas:jina",
+      "target": "jina",
       "title": "Jina",
       "track": "commercial_saas_top20",
       "category": "web_reader_markdown",
@@ -1673,7 +1673,7 @@
       "tools_count": null,
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 17196.27,
+      "latency_ms": 17090.45,
       "unit_price_usd": null,
       "monthly_entry_price_usd": null,
       "pricing_source_url": "https://jina.ai/reader/",
@@ -1683,7 +1683,7 @@
       "blocked_by_paywall": false
     },
     {
-      "target": "saas:brave-search",
+      "target": "brave-search",
       "title": "Brave Search",
       "track": "commercial_saas_top20",
       "category": "web_search_serp",
@@ -1710,7 +1710,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:perplexity",
+      "target": "perplexity",
       "title": "Perplexity",
       "track": "commercial_saas_top20",
       "category": "llm_search_inference",
@@ -1737,7 +1737,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:brightdata",
+      "target": "brightdata",
       "title": "BrightData",
       "track": "commercial_saas_top20",
       "category": "residential_proxy_unlocker",
@@ -1764,7 +1764,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:tavily",
+      "target": "tavily",
       "title": "Tavily",
       "track": "commercial_saas_top20",
       "category": "agent_web_search",
@@ -1780,7 +1780,7 @@
       "tools_count": null,
       "sample_call_ok": null,
       "sample_call_tool": "",
-      "latency_ms": 130.76,
+      "latency_ms": 1344.14,
       "unit_price_usd": 0.008,
       "monthly_entry_price_usd": null,
       "pricing_source_url": "https://docs.tavily.com/documentation/api-credits",
@@ -1790,7 +1790,7 @@
       "blocked_by_paywall": false
     },
     {
-      "target": "saas:serpapi",
+      "target": "serpapi",
       "title": "SerpAPI",
       "track": "commercial_saas_top20",
       "category": "serp_scraping",
@@ -1817,7 +1817,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:serper",
+      "target": "serper",
       "title": "Serper",
       "track": "commercial_saas_top20",
       "category": "google_serp_api",
@@ -1844,7 +1844,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:scraperapi",
+      "target": "scraperapi",
       "title": "ScraperAPI",
       "track": "commercial_saas_top20",
       "category": "proxy_scraping_api",
@@ -1871,7 +1871,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:scrapingbee",
+      "target": "scrapingbee",
       "title": "ScrapingBee",
       "track": "commercial_saas_top20",
       "category": "headless_scraping_api",
@@ -1898,7 +1898,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:browserless",
+      "target": "browserless",
       "title": "Browserless",
       "track": "commercial_saas_top20",
       "category": "headless_browser_cloud",
@@ -1925,7 +1925,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:zenrows",
+      "target": "zenrows",
       "title": "ZenRows",
       "track": "commercial_saas_top20",
       "category": "antibot_scraping_api",
@@ -1952,7 +1952,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:diffbot",
+      "target": "diffbot",
       "title": "Diffbot",
       "track": "commercial_saas_top20",
       "category": "structured_web_extraction",
@@ -1963,7 +1963,7 @@
       "http_status": 401,
       "verdict": "BLOCKED_BY_API_PAYWALL",
       "reason": "paid_api_key_required_http_401",
-      "paywall_evidence_snippet": "{\"message\":\"Unauthorized. Token is required.\",\"requestId\":\"37e0ebb17ba6ce3d699c4f95f620732a\",\"code\":401}",
+      "paywall_evidence_snippet": "{\"requestId\":\"26b4aecf79c957893a6964b45939a3d5\",\"code\":401,\"message\":\"Unauthorized. Token is required.\"}",
       "fake_200_detected": false,
       "fake_200_evidence_snippet": "",
       "tools_count": null,
@@ -1979,7 +1979,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:hunter-io",
+      "target": "hunter-io",
       "title": "Hunter.io",
       "track": "commercial_saas_top20",
       "category": "email_verification_enrichment",
@@ -2006,7 +2006,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:oxylabs",
+      "target": "oxylabs",
       "title": "Oxylabs",
       "track": "commercial_saas_top20",
       "category": "enterprise_proxy_scraper",
@@ -2033,7 +2033,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:clearbit",
+      "target": "clearbit",
       "title": "Clearbit",
       "track": "commercial_saas_top20",
       "category": "b2b_company_enrichment",
@@ -2060,7 +2060,7 @@
       "blocked_by_paywall": true
     },
     {
-      "target": "saas:clay",
+      "target": "clay",
       "title": "Clay",
       "track": "commercial_saas_top20",
       "category": "b2b_waterfall_enrichment",
@@ -2231,7 +2231,7 @@
     {
       "target": "mrexodia/ida-pro-mcp",
       "track": "oss_mcp_top50",
-      "stars": 13715,
+      "stars": 13716,
       "category": "Python",
       "verdict": "UNHOSTED_LOCAL_DESKTOP_BRIDGE",
       "hosted_availability": "unhosted_local_desktop",
@@ -2569,7 +2569,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:firecrawl",
+      "target": "firecrawl",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "web_scraping_markdown",
@@ -2579,7 +2579,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:apify",
+      "target": "apify",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "web_scraping_actors",
@@ -2589,7 +2589,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:exa",
+      "target": "exa",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "neural_web_search",
@@ -2599,7 +2599,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:jina",
+      "target": "jina",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "web_reader_markdown",
@@ -2609,7 +2609,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:brave-search",
+      "target": "brave-search",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "web_search_serp",
@@ -2619,7 +2619,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:brightdata",
+      "target": "brightdata",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "residential_proxy_unlocker",
@@ -2629,7 +2629,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:tavily",
+      "target": "tavily",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "agent_web_search",
@@ -2639,7 +2639,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:serpapi",
+      "target": "serpapi",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "serp_scraping",
@@ -2649,7 +2649,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:serper",
+      "target": "serper",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "google_serp_api",
@@ -2659,7 +2659,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:scraperapi",
+      "target": "scraperapi",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "proxy_scraping_api",
@@ -2669,7 +2669,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:scrapingbee",
+      "target": "scrapingbee",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "headless_scraping_api",
@@ -2679,7 +2679,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:browserless",
+      "target": "browserless",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "headless_browser_cloud",
@@ -2689,7 +2689,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:zenrows",
+      "target": "zenrows",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "antibot_scraping_api",
@@ -2699,7 +2699,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:diffbot",
+      "target": "diffbot",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "structured_web_extraction",
@@ -2709,7 +2709,7 @@
       "gap_reason": "no_verified_1to1_bazaar_card"
     },
     {
-      "target": "saas:oxylabs",
+      "target": "oxylabs",
       "track": "commercial_saas_top20",
       "stars": null,
       "category": "enterprise_proxy_scraper",
@@ -2742,8 +2742,8 @@
       "card_id": "live_gpu_and_llm_compute_arb_oracle",
       "title": "全球实时 GPU 现货/租赁算力与 LLM API 性价比悬崖套利预言机（OpenRouter + Vast.ai + RunPod + Shadeform 15云直连 + Atom 1 帕累托悬崖二分 + Atom 4 E-Proces…",
       "description": "",
-      "ok_count": 30,
-      "external_paid_ok_count": 30,
+      "ok_count": 31,
+      "external_paid_ok_count": 31,
       "price_micros": 4000,
       "status_tag": ""
     },
@@ -2751,8 +2751,8 @@
       "card_id": "treg_wholesale_tool_bridge",
       "title": "Treg 商业工具全能批发总桥（4,200+ API / 140 供应商，含假 200 拦截与只读缓存）",
       "description": "",
-      "ok_count": 25,
-      "external_paid_ok_count": 25,
+      "ok_count": 32,
+      "external_paid_ok_count": 32,
       "price_micros": 50000,
       "status_tag": ""
     },
@@ -2829,6 +2829,15 @@
       "status_tag": ""
     },
     {
+      "card_id": "bazaar_people_routed_v1",
+      "title": "bazaar.people Verified-Only People & Corporate Contact Router (ArchiveCache 100%/10% + BYOK 0%)",
+      "description": "",
+      "ok_count": 17,
+      "external_paid_ok_count": 17,
+      "price_micros": 25000,
+      "status_tag": ""
+    },
+    {
       "card_id": "us_tls_dnssec_dmarc_witness_live",
       "title": "US-Direct Live TLS Leaf Cert SHA-256, Cloudflare DoH DNSSEC/CAA/SPF/DMARC & FreeTSA Forensic Witness",
       "description": "",
@@ -2889,15 +2898,6 @@
       "ok_count": 11,
       "external_paid_ok_count": 11,
       "price_micros": 100000,
-      "status_tag": ""
-    },
-    {
-      "card_id": "vantage_tls_doh_witness",
-      "title": "非 CGNAT 独立公网节点 (206.189.67.53) 三源 DoH 共识 + TLS 1.3 证书链 + NIST 随机脉冲时间戳见证",
-      "description": "",
-      "ok_count": 24,
-      "external_paid_ok_count": 10,
-      "price_micros": 15000,
       "status_tag": ""
     }
   ]
