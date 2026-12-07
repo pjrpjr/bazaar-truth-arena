@@ -1,0 +1,328 @@
+{
+  "ok": true,
+  "probed_at_utc": "2026-12-07T20:27:43Z",
+  "targets_probed": 16,
+  "live_jsonrpc_ok": 9,
+  "fake_200_trapped": 0,
+  "auth_walled_count": 7,
+  "fail_or_degraded_count": 7,
+  "median_latency_ms": 363.13,
+  "p95_latency_ms": 774.3,
+  "external_probes": [
+    {
+      "target": "ac.inference.sh/mcp",
+      "title": "inference.sh",
+      "url": "https://sh.inference.ac",
+      "repo": "",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 774.3,
+      "bazaar_replacement_card": "iron_router_live_proxy_actuator_v2"
+    },
+    {
+      "target": "ad.spiral/spiral",
+      "title": "Spiral",
+      "url": "https://public-api.spiral.ad/mcp",
+      "repo": "",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 734.2,
+      "bazaar_replacement_card": "oss_arxiv_scholar_radar_mcp"
+    },
+    {
+      "target": "academy.serviceengineer/se-ai",
+      "title": "Service Engineer AI",
+      "url": "https://api.serviceengineer.academy/mcp",
+      "repo": "",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 680.02,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ac.inference.sh/mcp",
+      "title": "inference.sh",
+      "url": "https://api.inference.sh/mcp",
+      "repo": "",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 608.92,
+      "bazaar_replacement_card": "iron_router_live_proxy_actuator_v2"
+    },
+    {
+      "target": "academy.mycontent/google-ads",
+      "title": "MyContent Google Ads",
+      "url": "https://googleads-mcp.mycontent.academy/mcp",
+      "repo": "",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 497.32,
+      "bazaar_replacement_card": "oss_github_repo_auditor_mcp"
+    },
+    {
+      "target": "ad.apogee/apogee",
+      "title": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat",
+      "url": "https://app.apogee.ad/mcp",
+      "repo": "https://github.com/ApogeeGIT/apogee-mcp",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 367.34,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ac.snag/snag",
+      "title": "ac.snag/snag",
+      "url": "https://mcp.snag.ac/mcp",
+      "repo": "",
+      "probe_ok": false,
+      "http_status": 401,
+      "verdict": "AUTH_WALLED",
+      "reason": "http_401_requires_oauth_or_key",
+      "fake_200_detected": false,
+      "latency_ms": 116.24,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ad.pantheon/mcp",
+      "title": "Pantheon",
+      "url": "https://mcp.pantheon.ad/mcp",
+      "repo": "",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_SSE_OK",
+      "reason": "valid_mcp_sse_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 521.4,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ad.inside/inside-ads",
+      "title": "Inside Ads",
+      "url": "https://app.inside.ad/api/mcp",
+      "repo": "",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 413.4,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ac.mizan/registry",
+      "title": "Mizan",
+      "url": "https://mizan.ac/mcp",
+      "repo": "",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_SSE_OK",
+      "reason": "valid_mcp_sse_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 358.93,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "academy.ase/periodic-system",
+      "title": "Agentic Engineering Periodic System",
+      "url": "https://ase.academy/mcp",
+      "repo": "",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 343.07,
+      "bazaar_replacement_card": "oss_github_repo_auditor_mcp"
+    },
+    {
+      "target": "ad.getle/leads",
+      "title": "Getlead",
+      "url": "https://mcp.getle.ad/mcp",
+      "repo": "https://github.com/Adgrowofficial/getlead-mcp",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 324.69,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ac.compare/air-conditioners",
+      "title": "compare.ac: US air conditioner, heat pump and space heater prices",
+      "url": "https://compare.ac/api/mcp",
+      "repo": "",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 314.97,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "ac.tandem/docs-mcp",
+      "title": "ac.tandem/docs-mcp",
+      "url": "https://tandem.ac/mcp",
+      "repo": "https://github.com/frumu-ai/tandem",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 314.76,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "academy.jasonlau/classes",
+      "title": "Jason Lau Academy",
+      "url": "https://jasonlau.academy/mcp",
+      "repo": "",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 300.82,
+      "bazaar_replacement_card": "bazaar_antientropy_tool_amplifier_v1"
+    },
+    {
+      "target": "academy.apexai/apex-ai-academy",
+      "title": "Apex AI Academy",
+      "url": "https://apexai.academy/mcp",
+      "repo": "https://github.com/ApexAI-Academy/sample-agents",
+      "probe_ok": true,
+      "http_status": 200,
+      "verdict": "LIVE_MCP_JSONRPC_OK",
+      "reason": "valid_jsonrpc_initialize",
+      "fake_200_detected": false,
+      "latency_ms": 204.2,
+      "bazaar_replacement_card": "oss_hn_lobsters_pain_radar_mcp"
+    }
+  ],
+  "bazaar_proven_leaders": [
+    {
+      "card_id": "auth_email_deliverability_mx_spf_dmarc_disposable_verifier",
+      "ok_count": 380,
+      "external_paid_ok_count": 321,
+      "price_micros": 2500,
+      "status_tag": ""
+    },
+    {
+      "card_id": "agentmail_mailbox_io",
+      "ok_count": 209,
+      "external_paid_ok_count": 172,
+      "price_micros": 20000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "esmtp_mx_receive_206",
+      "ok_count": 56,
+      "external_paid_ok_count": 54,
+      "price_micros": 10000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "us_zero_ram_web_markdown_fetch_live",
+      "ok_count": 52,
+      "external_paid_ok_count": 52,
+      "price_micros": 20000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "live_gpu_and_llm_compute_arb_oracle",
+      "ok_count": 27,
+      "external_paid_ok_count": 27,
+      "price_micros": 4000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "planetary_evt_tail_contagion_shield",
+      "ok_count": 23,
+      "external_paid_ok_count": 23,
+      "price_micros": 5000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "multi_tsa_rfc3161_failover_molecule",
+      "ok_count": 22,
+      "external_paid_ok_count": 22,
+      "price_micros": 15000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "us_govcon_renewal_cliff_and_pricing_intel",
+      "ok_count": 22,
+      "external_paid_ok_count": 22,
+      "price_micros": 5000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "apex_platform_genome_radar_live",
+      "ok_count": 21,
+      "external_paid_ok_count": 21,
+      "price_micros": 50000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "evm_patch_drift_oracle_live",
+      "ok_count": 21,
+      "external_paid_ok_count": 21,
+      "price_micros": 50000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "lw_hmrc_taric_hs10_customs_duty_export_control_gate",
+      "ok_count": 228,
+      "external_paid_ok_count": 19,
+      "price_micros": 4000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "notary_codex_merkle_verifier_live",
+      "ok_count": 19,
+      "external_paid_ok_count": 19,
+      "price_micros": 50000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "verifiable_savings_x402_invoice_molecule",
+      "ok_count": 18,
+      "external_paid_ok_count": 18,
+      "price_micros": 8000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "ocean_freight_ghost_slot_arb_oracle",
+      "ok_count": 16,
+      "external_paid_ok_count": 16,
+      "price_micros": 4000,
+      "status_tag": ""
+    },
+    {
+      "card_id": "ndjson_1gbs_native_capi_aggregator",
+      "ok_count": 14,
+      "external_paid_ok_count": 14,
+      "price_micros": 3000,
+      "status_tag": ""
+    }
+  ]
+}
